@@ -1,5 +1,7 @@
 # `laplaceliu/tycho_math`
 
+> Part of the [Tycho](https://github.com/tycho-mbt/tycho) graphics stack — mounted there as the `math/` submodule.
+
 Zero-dependency, pure-MoonBit fixed-dimension graphics and geometry math, in the spirit of Rust `glam` and C++ `GLM` / `DirectXMath`.
 
 ## Highlights
@@ -20,7 +22,8 @@ laplaceliu/tycho_math
 The dependency arrow only points down: `laplaceliu/tycho` (RHI), `laplaceliu/tycho_2d`, and
 `laplaceliu/tycho_ui` consume this package, but `tycho_math` never imports them. That is what
 keeps it publishable on its own and usable from `native` / `wasm` / `wasm-gc` / `js` projects
-that have no GPU stack at all. `check-math-layering.sh` guards this contract.
+that have no GPU stack at all. `tools/check-gates.py math-layering` in the
+[meta-repo](https://github.com/tycho-mbt/tycho) guards this contract.
 
 ## Quick start
 
